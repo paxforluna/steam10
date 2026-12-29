@@ -8,7 +8,7 @@
 
 Native, unofficial Steam companion for BlackBerry 10 · **0.9.0 Public Beta**
 
-[Download](https://github.com/paxforluna/steam10/releases) · [Website](https://paxforluna.com/steam10.html) · [Setup guide](INSTALLATION.md) · [Privacy](PRIVACY.md)
+[Download](https://github.com/paxforluna/steam10/releases) · [MyBlackBerry World](https://myblackberry.ru/en/blackberry-world/steam10/) · [Website](https://paxforluna.com/steam10.html) · [Setup guide](INSTALLATION.md) · [Privacy](PRIVACY.md)
 
 <img src="assets/promotion.png" width="960" alt="Steam10 promotional artwork with three BlackBerry Classic phone mockups">
 
@@ -42,6 +42,12 @@ Steam10 brings your Steam game library, friends, wishlist, store and news to Bla
 
 
 Usernames and avatars have been anonymized for privacy. Game listings, prices and statistics reflect the captured screens and may change.
+
+## Downloads
+
+- [GitHub Releases](https://github.com/paxforluna/steam10/releases/tag/v0.9.0-beta) — public beta BAR package.
+- [MyBlackBerry World](https://myblackberry.ru/en/blackberry-world/steam10/) — published and available.
+- BAR Installer — submitted, awaiting review.
 
 ## Installing Steam10
 
