@@ -6,11 +6,13 @@
 
 **Your Steam library. Your BlackBerry.**
 
-Native, unofficial Steam companion for BlackBerry 10 · **0.9.0 Public Beta**
+Native, unofficial Steam companion for BlackBerry 10 · **0.9.1 Public Beta**
 
-[Download](https://github.com/paxforluna/steam10/releases) · [MyBlackBerry World](https://myblackberry.ru/en/blackberry-world/steam10/) · [Website](https://paxforluna.com/steam10.html) · [Setup guide](INSTALLATION.md) · [Privacy](PRIVACY.md)
+[Download](https://github.com/paxforluna/steam10/releases) · [MyBlackBerry World](https://myblackberry.ru/en/blackberry-world/steam10/) · [BAR Installer](https://barinstaller.online/download/Games/Steam10-0_9_1-beta.bar) · [Website](https://paxforluna.com/steam10.html) · [Setup guide](INSTALLATION.md) · [Privacy](PRIVACY.md)
 
-<img src="assets/promotion.png" width="960" alt="Steam10 promotional artwork with three BlackBerry Classic phone mockups">
+<img src="assets/promotion.png" width="960" alt="Steam10 0.9.0 launch artwork with three BlackBerry Classic phone mockups">
+
+<p>Original 0.9.0 launch artwork.</p>
 
 </div>
 
@@ -23,9 +25,20 @@ Steam10 brings your Steam game library, friends, wishlist, store and news to Bla
 - See review summaries, player counts and downloadable content when available.
 - Follow official and personalized Steam news.
 - View friends, their activity, shared games and your profile.
-- Configure wishlist sale and watched-friend notifications, custom MP3 notification sound, browser selection and keyboard shortcuts.
+- Configure wishlist sale, friend online and watched-friend game notifications, custom MP3 notification sound, browser selection and keyboard shortcuts.
 - Use cached account data offline and optionally remember sign-in.
 - Switch between English, Polish and Russian.
+
+## What’s new in 0.9.1 — Hotfix
+
+- Added optional online notifications for all Steam friends.
+- Improved watched-friend game notifications.
+- Added a last activity check indicator.
+- Fixed Active Frame initialization.
+- Automatically load Steam Store deals after sign-in.
+- Improved background refreshing and promotional artwork caching.
+
+Tested on BlackBerry Classic. See [the full changelog](CHANGELOG.md).
 
 ## Screenshots
 
@@ -41,13 +54,13 @@ Steam10 brings your Steam game library, friends, wishlist, store and news to Bla
 | <img src="assets/screenshots/settings.png" width="230" alt="Settings"> | <img src="assets/screenshots/alerts.png" width="230" alt="Notification settings"> | <img src="assets/screenshots/active_frame.png" width="230" alt="Active Frame"> |
 
 
-Usernames and avatars have been anonymized for privacy. Game listings, prices and statistics reflect the captured screens and may change.
+Screenshots are from the original public beta. Usernames and avatars have been anonymized for privacy. Game listings, prices and statistics reflect the captured screens and may change.
 
 ## Downloads
 
-- [GitHub Releases](https://github.com/paxforluna/steam10/releases/tag/v0.9.0-beta) — public beta BAR package.
+- [GitHub Releases](https://github.com/paxforluna/steam10/releases/tag/v0.9.1-beta) — public beta BAR package.
 - [MyBlackBerry World](https://myblackberry.ru/en/blackberry-world/steam10/) — published and available.
-- BAR Installer — submitted, awaiting review.
+- [BAR Installer](https://barinstaller.online/download/Games/Steam10-0_9_1-beta.bar) — direct BAR package download.
 
 ## Installing Steam10
 

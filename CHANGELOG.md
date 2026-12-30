@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.9.1 Public Beta — Hotfix
+
+30 December 2026 · Build 1 (0.9.1.1) · [GitHub release](https://github.com/paxforluna/steam10/releases/tag/v0.9.1-beta)
+
+- Added optional online notifications for all Steam friends.
+- Improved watched-friend game notifications.
+- Added a last activity check indicator.
+- Fixed Active Frame initialization.
+- Automatically load Steam Store deals after sign-in.
+- Improved background refreshing and promotional artwork caching.
+
+Tested on BlackBerry Classic. Background notifications require the application process to remain running.
+
 ## 0.9.0 Public Beta
 
 First public beta of Steam10 for BlackBerry 10.
